@@ -1,0 +1,12 @@
+person_id,activity_date,source_table,activity_type
+1,2024-02-15,measurement,lab
+1,2024-03-01,visit_occurrence,outpatient_visit
+2,2024-04-01,visit_occurrence,outpatient_visit
+3,2024-03-01,drug_exposure,medication_record
+4,2024-02-01,visit_occurrence,outpatient_visit
+5,2024-02-01,drug_exposure,medication_record
+5,2024-06-01,visit_occurrence,outpatient_visit
+6,2024-07-01,measurement,lab
+7,2024-11-01,visit_occurrence,outpatient_visit
+9,2024-01-01,visit_occurrence,inpatient_visit
+10,2024-12-31,visit_occurrence,outpatient_visit

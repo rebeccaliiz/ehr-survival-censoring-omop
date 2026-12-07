@@ -1,0 +1,5 @@
+person_id,event_date,event_type,source_table
+1,2024-04-01,hospitalization,visit_occurrence
+5,2024-05-01,hospitalization,visit_occurrence
+6,2024-08-01,hospitalization,visit_occurrence
+7,2024-06-15,hospitalization,visit_occurrence

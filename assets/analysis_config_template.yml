@@ -1,0 +1,137 @@
+analysis_metadata:
+  current_runtime_date: null
+  database_cutoff_date: null
+  mortality_coverage_start_date: null
+  mortality_coverage_end_date: null
+  study_start_date: null
+  study_end_date: null
+  notes: null
+
+research_question:
+  original_question: null
+  analysis_type: "time_to_event"
+  objective: null
+  estimand: null
+  is_descriptive: null
+  is_comparative: null
+  is_causal: null
+
+cohort:
+  population_description: null
+  cohort_definition: null
+  inclusion_criteria: []
+  exclusion_criteria: []
+  index_date_rule: null
+  baseline_observation_days_required: null
+  allow_prior_event: null
+
+comparison:
+  has_comparison_groups: false
+  exposure_groups: []
+  exposure_definition: null
+  comparator_definition: null
+  treatment_switching_handling: null
+  treatment_discontinuation_handling: null
+
+endpoint:
+  endpoint_name: null
+  endpoint_type: null
+  event_definition: null
+  event_source_tables: []
+  event_concept_sets: []
+  first_event_only: true
+  count_events_on_index_date: null
+  death_role: null
+  death_role_allowed_values:
+    - primary_endpoint
+    - composite_endpoint_component
+    - competing_event
+    - intercurrent_event
+    - data_quality_signal
+    - not_relevant
+
+ehr_observability:
+  meaningful_activity_definition: null
+  meaningful_activity_tables:
+    - visit_occurrence
+    - condition_occurrence
+    - procedure_occurrence
+    - drug_exposure
+    - measurement
+    - observation
+  exclude_activity_tables: []
+  inactivity_gap_days: null
+  require_activity_after_index: null
+
+mortality:
+  mortality_source: null
+  mortality_coverage_start_date: null
+  mortality_coverage_end_date: null
+  death_date_field: death_date
+  death_provenance_field: death_type_concept_id
+  linked_mortality_available: null
+
+censoring:
+  primary_strategy: null
+  primary_strategy_allowed_values:
+    - mortality_coverage_end
+    - database_cutoff
+    - study_end
+    - last_meaningful_activity
+    - last_meaningful_activity_plus_gap
+    - earliest_applicable_date
+  sensitivity_strategies: []
+  censoring_reason_categories:
+    - event_observed
+    - censored_at_database_cutoff
+    - censored_at_mortality_coverage_end
+    - censored_at_study_end
+    - censored_at_last_meaningful_activity
+    - censored_after_inactivity_gap
+    - competing_event_observed
+    - excluded_insufficient_observability
+    - excluded_death_before_index
+    - unresolved_missing_required_date
+
+evidence_tracking:
+  observed_evidence: []
+  derived_evidence: []
+  assumptions: []
+  unresolved_uncertainties: []
+
+validation:
+  required_checks:
+    - required_columns_present
+    - followup_end_date_not_before_index
+    - days_followup_non_negative
+    - event_date_not_after_followup_end_when_event_indicator_is_1
+    - death_date_not_before_index
+    - activity_after_death_flagged
+    - censoring_reason_present_for_all_patients
+    - censoring_reasons_sum_to_cohort_size
+    - censoring_rates_by_group
+    - followup_distribution_summary
+    - alternative_censoring_logic_comparison
+  subgroup_checks:
+    - exposure_group
+    - age_group
+    - sex
+    - site
+    - baseline_utilization
+  manual_review_cases: []
+
+output:
+  expected_columns:
+    - person_id
+    - index_date
+    - event_date
+    - death_date
+    - last_activity_date
+    - censor_date
+    - followup_end_date
+    - days_followup
+    - event_indicator
+    - censoring_reason
+  include_assumption_summary: true
+  include_validation_summary: true
+  include_researcher_limitations: true

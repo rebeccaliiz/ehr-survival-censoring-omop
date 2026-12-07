@@ -1,0 +1,11 @@
+person_id,index_date,event_date,event_component,death_date,last_activity_date,censor_date,followup_end_date,days_followup,event_indicator,censoring_reason,death_before_index_flag,activity_after_death_flag
+1,2024-01-01,2024-06-01,death,2024-06-01,2024-03-01,2024-12-31,2024-06-01,152,1,event_observed,False,False
+2,2024-01-01,,,,2024-04-01,2024-12-31,2024-12-31,365,0,censored_at_mortality_coverage_end,False,False
+3,2024-01-01,2024-09-01,death,2024-09-01,2024-03-01,2024-12-31,2024-09-01,244,1,event_observed,False,False
+4,2024-01-01,2023-12-15,death,2023-12-15,2024-02-01,2024-12-31,2023-12-15,-17,1,event_observed,True,True
+5,2024-01-01,,,,2024-06-01,2024-12-31,2024-12-31,365,0,censored_at_mortality_coverage_end,False,False
+6,2024-01-01,2024-05-01,death,2024-05-01,2024-07-01,2024-12-31,2024-05-01,121,1,event_observed,False,True
+7,2024-01-01,,,,2024-11-01,2024-12-31,2024-12-31,365,0,censored_at_mortality_coverage_end,False,False
+8,2024-01-01,,,,,2024-12-31,2024-12-31,365,0,censored_at_mortality_coverage_end,False,False
+9,2024-01-01,2024-01-01,death,2024-01-01,2024-01-01,2024-12-31,2024-01-01,0,1,event_observed,False,False
+10,2024-01-01,,,,2024-12-31,2024-12-31,2024-12-31,365,0,censored_at_mortality_coverage_end,False,False

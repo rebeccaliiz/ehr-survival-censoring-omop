@@ -1,0 +1,6 @@
+person_id,death_date,death_source,death_type_concept_id
+1,2024-06-01,linked_mortality,32817
+3,2024-09-01,linked_mortality,32817
+4,2023-12-15,linked_mortality,32817
+6,2024-05-01,linked_mortality,32817
+9,2024-01-01,linked_mortality,32817

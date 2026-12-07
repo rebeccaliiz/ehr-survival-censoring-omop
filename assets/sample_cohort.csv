@@ -1,0 +1,11 @@
+person_id,index_date,exposure_group,scenario
+1,2024-01-01,Drug A,Linked death after recent EHR activity
+2,2024-01-01,Drug A,No death; limited EHR activity; administrative censoring
+3,2024-01-01,Drug A,Linked death months after last EHR activity
+4,2024-01-01,Drug A,Death before index; invalid timeline to flag
+5,2024-01-01,Drug B,Non-death event present but mortality is primary endpoint
+6,2024-01-01,Drug B,EHR activity after recorded death
+7,2024-01-01,Drug B,Non-death event; no death through mortality cutoff
+8,2024-01-01,Drug B,No post-index EHR activity and no linked death
+9,2024-01-01,Drug B,Death on index date
+10,2024-01-01,Drug B,Active through mortality cutoff with no death
